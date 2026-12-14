@@ -54,6 +54,7 @@ def main():
     parser.add_argument("--scores", type=int, choices=SCORES, nargs=5, default=DEFAULT)
     args = parser.parse_args()
     prior = PRIORS[args.group]
+    print("SPDX-License-Identifier: CC0-1.0")
     print("ILLUSTRATIVE MODEL ONLY | no clinical forecasts or participant records")
     print("P(H=1 | A)=1/10, P(H=1 | B)=1/5. Given H, annual scores are independent.")
     print("P(14 | H=1)=3/4, P(14 | H=0)=1/4. All other scores equal 11.")

@@ -1,3 +1,4 @@
+<!-- SPDX-License-Identifier: CC-BY-4.0 -->
 # forecast-disclosure
 
 A small worked example of how much a series of shared risk scores can reveal about something a person kept private. It is an arithmetic example written for teaching. It is not a study, and every number in it is made up.
